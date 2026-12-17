@@ -7,7 +7,6 @@ on:
       - main
     paths:
       - "ZopMod.apk"
-      - "version.json"
       - ".github/workflows/release.yml"
 
 permissions:
