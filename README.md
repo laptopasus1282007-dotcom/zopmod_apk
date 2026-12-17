@@ -5,23 +5,29 @@
 <h1 align="center">ZopMod — Smart Strict Alarm App (Android)</h1>
 
 <p align="center">
+  <a href="https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk">
+    <img src="https://img.shields.io/badge/DOWNLOAD_APK-ZopMod_v1.0.55_(5.38_MB)-2563eb?style=for-the-badge&logo=android&logoColor=white" alt="Download ZopMod APK" />
+  </a>
+</p>
+
+<p align="center">
   Heavy sleeper alarm clock with Strict Mode, 5-Min Full-Screen Wake-Up Check, Math/QR/Shake/Step missions, loud offline ringtones & custom voice alarms. Works 100% offline.
 </p>
 
 ---
 
-## ⬇️ Download ZopMod APK
+## ⬇️ 1-Click Direct Download
 
-👉 **[Download ZopMod.apk (Latest Release v1.0.55)](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)**
+> **👉 [TAP HERE TO DOWNLOAD ZopMod.apk (v1.0.55)](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)**
 
-*(Direct download link: `https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk`)*
+*(Shareable 1-click link: `https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk`)*
 
 ---
 
 ## 📱 How to Install on Android (इंस्टॉल कसे करावे?)
 
-1. Tap **[Download ZopMod.apk](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)** above to download the APK file (`~5.4 MB`).
-2. Open the downloaded **`ZopMod.apk`** from your browser downloads or notification bar.
+1. Tap the blue **[Download ZopMod.apk](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)** button above (`5.38 MB`).
+2. Open the downloaded **`ZopMod.apk`** from Chrome downloads or notifications.
 3. If Android asks *"For your security, your phone is not allowed to install unknown apps"*, tap **Settings → Allow from this source** once, then tap **Install**.
 4. Open **ZopMod** and grant **Alarms & Reminders**, **Notifications**, and **Display Over Other Apps** so alarms wake your screen reliably even when locked.
 
