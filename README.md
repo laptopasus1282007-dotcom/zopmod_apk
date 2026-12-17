@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk">
-    <img src="https://img.shields.io/badge/DOWNLOAD_APK-ZopMod_v1.0.55_(5.38_MB)-2563eb?style=for-the-badge&logo=android&logoColor=white" alt="Download ZopMod APK" />
+    <img src="https://img.shields.io/badge/DOWNLOAD_APK-ZopMod_v1.0.56_(5.40_MB)-2563eb?style=for-the-badge&logo=android&logoColor=white" alt="Download ZopMod APK" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 
 ## ⬇️ 1-Click Direct Download
 
-> **👉 [TAP HERE TO DOWNLOAD ZopMod.apk (v1.0.55)](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)**
+> **👉 [TAP HERE TO DOWNLOAD ZopMod.apk (v1.0.56)](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)**
 
 *(Shareable 1-click link: `https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk`)*
 
@@ -26,7 +26,7 @@
 
 ## 📱 How to Install on Android (इंस्टॉल कसे करावे?)
 
-1. Tap the blue **[Download ZopMod.apk](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)** button above (`5.38 MB`).
+1. Tap the blue **[Download ZopMod.apk](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)** button above (`5.40 MB`).
 2. Open the downloaded **`ZopMod.apk`** from Chrome downloads or notifications.
 3. If Android asks *"For your security, your phone is not allowed to install unknown apps"*, tap **Settings → Allow from this source** once, then tap **Install**.
 4. Open **ZopMod** and grant **Alarms & Reminders**, **Notifications**, and **Display Over Other Apps** so alarms wake your screen reliably even when locked.
