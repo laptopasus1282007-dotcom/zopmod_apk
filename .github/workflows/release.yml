@@ -1,0 +1,39 @@
+name: Publish ZopMod APK Release
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "ZopMod.apk"
+      - "version.json"
+
+permissions:
+  contents: write
+
+jobs:
+  publish-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Read version metadata
+        id: meta
+        run: |
+          VERSION_NAME=$(python3 -c 'import json; print(json.load(open("version.json"))["versionName"])')
+          BUILD_ID=$(python3 -c 'import json; print(json.load(open("version.json"))["buildId"])')
+          echo "version_name=$VERSION_NAME" >> "$GITHUB_OUTPUT"
+          echo "build_id=$BUILD_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Publish latest GitHub Release with APK asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="latest"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" ZopMod.apk --clobber
+            gh release edit "$TAG" --title "ZopMod v${{ steps.meta.outputs.version_name }} (Build #${{ steps.meta.outputs.build_id }})" --notes "Latest Release APK for ZopMod Android Alarm App. Tap ZopMod.apk below for 1-click download."
+          else
+            gh release create "$TAG" ZopMod.apk --title "ZopMod v${{ steps.meta.outputs.version_name }} (Build #${{ steps.meta.outputs.build_id }})" --notes "Latest Release APK for ZopMod Android Alarm App. Tap ZopMod.apk below for 1-click download." --latest
+          fi
