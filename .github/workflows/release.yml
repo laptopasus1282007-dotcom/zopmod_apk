@@ -1,12 +1,14 @@
 name: Publish ZopMod APK Release
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
     paths:
       - "ZopMod.apk"
       - "version.json"
+      - ".github/workflows/release.yml"
 
 permissions:
   contents: write
