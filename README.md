@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk">
-    <img src="https://img.shields.io/badge/DOWNLOAD_APK-ZopMod_v1.0.67_(4.91_MB)-2563eb?style=for-the-badge&logo=android&logoColor=white" alt="Download ZopMod APK" />
+    <img src="https://img.shields.io/badge/DOWNLOAD_APK-ZopMod_v1.0.68_(4.91_MB)-2563eb?style=for-the-badge&logo=android&logoColor=white" alt="Download ZopMod APK" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 
 ## ⬇️ 1-Click Direct Download
 
-> **👉 [TAP HERE TO DOWNLOAD ZopMod.apk (v1.0.67)](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)**
+> **👉 [TAP HERE TO DOWNLOAD ZopMod.apk (v1.0.68)](https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk)**
 
 *(Shareable 1-click link: `https://github.com/laptopasus1282007-dotcom/zopmod_apk/raw/main/ZopMod.apk`)*
 
